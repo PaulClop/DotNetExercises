@@ -6,10 +6,12 @@
   <Project Path="ControlFlow/ControlFlow.csproj" Id="e9e6dec1-6de0-4aad-bb4f-2f507e3a42a5" />
   <Project Path="DataTypes/DataTypes.csproj" Id="d6d2a224-f42b-47f6-8dc7-d495451d1603" />
   <Project Path="EcGr1-Form/EcGr1-Form.csproj" Id="425a7758-cdec-4429-bb05-1a6f95880da4" />
+  <Project Path="EncapsulationExample/EncapsulationExample.csproj" Id="dba19f01-642c-47d7-8f5f-3a3a38349328" />
   <Project Path="ErrorsAndExceptions/ErrorsAndExceptions.csproj" Id="bff87215-82a8-4849-a1b7-aec0ffb6b269" />
   <Project Path="Exercise1/Exercise1.csproj" />
   <Project Path="LanguageFundamentals/LanguageFundamentals.csproj" Id="0fe44751-1718-42b4-ae6f-e8a6270d6e15" />
   <Project Path="LinqExercises/LinqExercises.csproj" Id="62d54ad4-73ee-454a-9e51-5b1c3ee22afa" />
   <Project Path="NewYear/NewYear.csproj" Id="9a0065ed-13fc-46b7-8059-3dc1e5ba53ca" />
+  <Project Path="OOPExercises/OOPExercises.csproj" Id="1cf65430-6b46-4d7f-9c1c-66bcb495abbc" />
   <Project Path="StringsAndRegexs/StringsAndRegexs.csproj" Id="34916961-f675-4d4c-a5dc-ff31c6af8c0b" />
 </Solution>
