@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="CalculateAge/CalculateAge.csproj" Id="ceeb6efa-bc56-423b-9919-9b567ee77321" />
+  <Project Path="ClassesAndObjects/ClassesAndObjects.csproj" Id="c172fbd7-6985-4e89-85f7-518e88479c1a" />
   <Project Path="Collections/Collections.csproj" Id="9a753812-4c4f-450c-9d79-cace110ef907" />
   <Project Path="ControlFlow.Tests/ControlFlow.Tests.csproj" Id="9ef31581-a71f-4e93-ab19-f3c7ab8341e2" />
   <Project Path="ControlFlow/ControlFlow.csproj" Id="e9e6dec1-6de0-4aad-bb4f-2f507e3a42a5" />
