@@ -16,5 +16,6 @@
   <Project Path="LinqExercises/LinqExercises.csproj" Id="62d54ad4-73ee-454a-9e51-5b1c3ee22afa" />
   <Project Path="NewYear/NewYear.csproj" Id="9a0065ed-13fc-46b7-8059-3dc1e5ba53ca" />
   <Project Path="OOPExercises/OOPExercises.csproj" Id="1cf65430-6b46-4d7f-9c1c-66bcb495abbc" />
+  <Project Path="PolymorphismExemple/PolymorphismExemple.csproj" Id="ff68a4eb-e2c4-43c2-bc55-701fa1044fe0" />
   <Project Path="StringsAndRegexs/StringsAndRegexs.csproj" Id="34916961-f675-4d4c-a5dc-ff31c6af8c0b" />
 </Solution>
