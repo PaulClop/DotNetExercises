@@ -1,0 +1,10 @@
+﻿namespace InheritanceExample;
+// base class / parent
+internal class Animal
+{
+    public string Name { get; set; }
+    public void Eat()
+    {
+        Console.WriteLine($"{Name} is eating.");
+    }
+}
